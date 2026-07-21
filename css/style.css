@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.form__subtitle{
+    color: #62f1c1;
+    font-size: 30px;
+    font-family: "Yuyu short", sans-serif;
+    margin-bottom: 20px;
+}
+.form__label{
+    display: block;
+    color: orange;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+.form__input{
+    width: 400px;
+    height: 25px;
+    background-color: #ffffff4c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border-radius: 30px;
+}
+.icon{
+    color: #ffffff4c;
+}
+.form__input--input {
+    border: none;
+    background-color: transparent;
+}
+.form__rember{
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
